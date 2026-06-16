@@ -1,0 +1,21 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace senai_200526.models2
+{
+    public class Estagiario
+    {
+         public class Estagiario : Funcionarios
+    {
+        public override void Bonus() {
+        double bonus = 0.05;
+        double add = Salario * bonus;
+        double total = Salario + add;
+
+        Console.WriteLine($"Olá, me chamo {Nome}, recebo {Salario}, sou estágiario e ganhei um bonus de {add}, no total meu salário ficou {total}");
+    }
+}
+    }
+}
